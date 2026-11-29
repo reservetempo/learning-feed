@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-28T18:55:30.494Z",
+  "updated": "2026-11-29T19:13:25.581Z",
   "videos": [
+    {
+      "id": "dgKcqv8Q-hI",
+      "title": "The Beach Boys' Mike Love dead at 85",
+      "channel": "CBC News",
+      "published": "2026-11-29T18:42:27+00:00"
+    },
+    {
+      "id": "E6GwhujmYPo",
+      "title": "'Infringes my rights as a Muslim woman:' teacher criticizes ruling on Quebec's Bill 21",
+      "channel": "CBC News",
+      "published": "2026-11-29T18:02:25+00:00"
+    },
+    {
+      "id": "xObIMwnIWWE",
+      "title": "They're taking a menopause pill, but symptoms are returning. Now, Health Canada's investigating",
+      "channel": "CBC News",
+      "published": "2026-11-29T13:07:51+00:00"
+    },
+    {
+      "id": "3-gKdQyVlNQ",
+      "title": "Danielle Smith says NDP will win next Alberta election if UCP becomes divided",
+      "channel": "CBC News",
+      "published": "2026-11-28T20:57:03+00:00"
+    },
     {
       "id": "q5lGQBALvr4",
       "title": "Blocked by Bill 21, a Quebec educator takes her teaching career to Ontario",
@@ -74,30 +98,6 @@
       "published": "2026-11-27T21:53:42+00:00"
     },
     {
-      "id": "nXFnmjEwAbI",
-      "title": "Bell, Rogers and Telus ordered to stop charging prohibited fees",
-      "channel": "CBC News",
-      "published": "2026-11-27T21:43:45+00:00"
-    },
-    {
-      "id": "574vIUCXnbY",
-      "title": "Is North Korea’s IT army infiltrating Canadian companies? | The Current",
-      "channel": "CBC News",
-      "published": "2026-11-27T21:10:37+00:00"
-    },
-    {
-      "id": "mvpjK2b9KRk",
-      "title": "What the Supreme Court's Bill 21 decision means for Quebec and its residents",
-      "channel": "CBC News",
-      "published": "2026-11-27T19:17:42+00:00"
-    },
-    {
-      "id": "tVilfb-5TR4",
-      "title": "Bill 21 ruling recognized Quebec's distinct character, says prof who help write it",
-      "channel": "CBC News",
-      "published": "2026-11-27T19:10:32+00:00"
-    },
-    {
       "id": "NhhNU5EHok4",
       "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
       "channel": "The New York Times",
@@ -108,12 +108,6 @@
       "title": "Down but not out: why ESG investing isn’t going away | FT Rethink",
       "channel": "Financial Times",
       "published": "2026-11-27T10:34:30+00:00"
-    },
-    {
-      "id": "SXx-sbU6et8",
-      "title": "Kites on ships, trash on fire, and a frosty coat of paint | We can have nice things, actually #3",
-      "channel": "The Thought Emporium",
-      "published": "2026-11-26T15:35:55+00:00"
     },
     {
       "id": "W4q9KCe3zMM",
@@ -132,12 +126,6 @@
       "title": "Scientists Said This Wave Was Impossible",
       "channel": "Veritasium",
       "published": "2026-11-25T14:00:52+00:00"
-    },
-    {
-      "id": "mugULawdFzA",
-      "title": "[clip] This ancient Mayan farming system still works | We can have nice things, actually",
-      "channel": "The Thought Emporium",
-      "published": "2026-11-24T17:48:45+00:00"
     },
     {
       "id": "Nat7S3OKDV0",
@@ -488,12 +476,6 @@
       "published": "2026-10-30T14:30:36+00:00"
     },
     {
-      "id": "0n6WoDIluv8",
-      "title": "Stopping the antibiotic apocalypse ft.@ExplosionsAndFire | We Can Have Nice Things, Actually: #2",
-      "channel": "The Thought Emporium",
-      "published": "2026-10-29T16:09:44+00:00"
-    },
-    {
       "id": "XjY6Og9jgR8",
       "title": "Why Kansas Ranchers Are Turning on Trump",
       "channel": "The New York Times",
@@ -708,12 +690,6 @@
       "title": "Engines haven't been fully mechanical in decades - and that's good!",
       "channel": "Technology Connections",
       "published": "2026-09-24T16:57:27+00:00"
-    },
-    {
-      "id": "tBol8lPCUOM",
-      "title": "We Could Just Feed Everyone | We Can Have Nice Things, Actually: #1",
-      "channel": "The Thought Emporium",
-      "published": "2026-09-24T14:52:40+00:00"
     },
     {
       "id": "3-dbZYctN7Q",
@@ -2132,6 +2108,12 @@
       "published": "2025-11-01T16:00:20+00:00"
     },
     {
+      "id": "HW-aygjNU1Q",
+      "title": "How hard is making a clone, really?",
+      "channel": "The Thought Emporium",
+      "published": "2025-10-24T16:00:38+00:00"
+    },
+    {
       "id": "GmwaJnj6pfY",
       "title": "Making liquid nitrogen from scratch (an absurd amount)",
       "channel": "NileRed",
@@ -2312,6 +2294,12 @@
       "published": "2025-09-04T22:15:26+00:00"
     },
     {
+      "id": "xSCl_FBbq_E",
+      "title": "Could we resurrect a steak?",
+      "channel": "The Thought Emporium",
+      "published": "2025-09-04T16:46:21+00:00"
+    },
+    {
       "id": "GQwTPH67YqY",
       "title": "I reinvented the C64 tape drive from the 80s... but tiny and USB",
       "channel": "bitluni",
@@ -2444,6 +2432,12 @@
       "published": "2025-07-05T16:57:18+00:00"
     },
     {
+      "id": "IAuapNwJ2vQ",
+      "title": "I built a Talking, Levitating Servo Skull from Warhammer 40k",
+      "channel": "The Thought Emporium",
+      "published": "2025-06-26T13:05:09+00:00"
+    },
+    {
       "id": "r0RZR8F84Gk",
       "title": "This Fan Uses Almost NO Power",
       "channel": "Tech Ingredients",
@@ -2460,6 +2454,12 @@
       "title": "From Cooktop to Optical Part",
       "channel": "Huygens Optics",
       "published": "2025-06-23T12:16:18+00:00"
+    },
+    {
+      "id": "ib-D1EelH4Y",
+      "title": "Giving your house plants genetic super powers",
+      "channel": "The Thought Emporium",
+      "published": "2025-06-20T17:14:06+00:00"
     },
     {
       "id": "hnvtstq3ztI",
