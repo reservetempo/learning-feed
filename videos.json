@@ -1,101 +1,125 @@
 {
-  "updated": "2026-11-29T19:13:25.581Z",
+  "updated": "2026-12-01T00:03:36.746Z",
   "videos": [
     {
-      "id": "dgKcqv8Q-hI",
-      "title": "The Beach Boys' Mike Love dead at 85",
+      "id": "s8KnIk-FOBs",
+      "title": "How 7 Supreme Court judges saw Quebec’s Bill 21 differently | About That",
       "channel": "CBC News",
-      "published": "2026-11-29T18:42:27+00:00"
+      "published": "2026-11-30T23:58:41+00:00"
     },
     {
-      "id": "E6GwhujmYPo",
-      "title": "'Infringes my rights as a Muslim woman:' teacher criticizes ruling on Quebec's Bill 21",
+      "id": "Pf87LdUjomo",
+      "title": "Quebec MNAs can carry on without swearing an oath to the King, but a 'royal mess' could still come",
       "channel": "CBC News",
-      "published": "2026-11-29T18:02:25+00:00"
+      "published": "2026-11-30T23:48:46+00:00"
     },
     {
-      "id": "xObIMwnIWWE",
-      "title": "They're taking a menopause pill, but symptoms are returning. Now, Health Canada's investigating",
-      "channel": "CBC News",
-      "published": "2026-11-29T13:07:51+00:00"
+      "id": "FaxbxdI64UM",
+      "title": "We Can See Forces Now",
+      "channel": "Steve Mould",
+      "published": "2026-11-30T22:32:17+00:00"
     },
     {
-      "id": "3-gKdQyVlNQ",
-      "title": "Danielle Smith says NDP will win next Alberta election if UCP becomes divided",
+      "id": "2rr_EnClUMc",
+      "title": "CIA had intelligence on Lee Harvey Oswald before JFK assassination, new report alleges",
       "channel": "CBC News",
-      "published": "2026-11-28T20:57:03+00:00"
+      "published": "2026-11-30T22:31:22+00:00"
     },
     {
-      "id": "q5lGQBALvr4",
-      "title": "Blocked by Bill 21, a Quebec educator takes her teaching career to Ontario",
+      "id": "a2olWLP_bAQ",
+      "title": "Quebec legislators can take seats without swearing oath to King — for now, judge rules",
       "channel": "CBC News",
-      "published": "2026-11-28T16:31:53+00:00"
+      "published": "2026-11-30T21:07:02+00:00"
     },
     {
-      "id": "G7QrCG_yZLY",
-      "title": "Two people killed in Israeli strike outside Gaza medical clinic",
+      "id": "KciAdWL2XMQ",
+      "title": "Whose lane is it anyway? Alberta and its cities collide | West of Centre",
       "channel": "CBC News",
-      "published": "2026-11-28T16:03:41+00:00"
+      "published": "2026-11-30T20:34:07+00:00"
+    },
+    {
+      "id": "Gx4ds5GatZk",
+      "title": "ICE Deported Their Mom to a Country She’d Never Been To",
+      "channel": "The New York Times",
+      "published": "2026-11-30T20:00:05+00:00"
+    },
+    {
+      "id": "IVA9T-Xcpl0",
+      "title": "Business leaders testify on use of algorithmic pricing at parliamentary hearing",
+      "channel": "CBC News",
+      "published": "2026-11-30T19:54:02+00:00"
+    },
+    {
+      "id": "JkMJ6bj5DNY",
+      "title": "Canadian ICC judge says court won't be intimidated by Trump | The Current",
+      "channel": "CBC News",
+      "published": "2026-11-30T19:35:56+00:00"
+    },
+    {
+      "id": "0r6DrlY6Yqw",
+      "title": "Dot matrix printers could print in full color. Sort of.",
+      "channel": "Technology Connections",
+      "published": "2026-11-30T18:56:40+00:00"
+    },
+    {
+      "id": "WpDv0NIRiA4",
+      "title": "What the Supreme Court ruling on Quebec secularism means for your rights | The House",
+      "channel": "CBC News",
+      "published": "2026-11-30T18:19:52+00:00"
+    },
+    {
+      "id": "-XST3JDrsSU",
+      "title": "Danielle Smith consolidates power at convention | Front Burner",
+      "channel": "CBC News",
+      "published": "2026-11-30T17:09:30+00:00"
+    },
+    {
+      "id": "ZIuKFOW6m00",
+      "title": "Most young people prefer sex education in school, global survey finds",
+      "channel": "CBC News",
+      "published": "2026-11-30T16:45:26+00:00"
+    },
+    {
+      "id": "7ztoc6xvfZc",
+      "title": "Israel approves deployment of international stabilization force to Gaza",
+      "channel": "CBC News",
+      "published": "2026-11-30T16:32:50+00:00"
+    },
+    {
+      "id": "YAUQeWOZrto",
+      "title": "Former Philippine president Duterte pleads not guilty to crimes against humanity",
+      "channel": "CBC News",
+      "published": "2026-11-30T13:04:51+00:00"
+    },
+    {
+      "id": "cjLc9G458tc",
+      "title": "A bill to help runaway children passed unanimously in P.E.I. So why the delay?",
+      "channel": "CBC News",
+      "published": "2026-11-30T12:42:50+00:00"
+    },
+    {
+      "id": "RLkMrS_zz80",
+      "title": "Drones with contraband keep infiltrating Quebec prisons. Guards say they're 'losing the battle'",
+      "channel": "CBC News",
+      "published": "2026-11-30T11:18:18+00:00"
+    },
+    {
+      "id": "y3vlTh50hEM",
+      "title": "Can you plan for a job that doesn’t exist? | FT Working It",
+      "channel": "Financial Times",
+      "published": "2026-11-30T06:06:26+00:00"
+    },
+    {
+      "id": "ME7zed9l0wQ",
+      "title": "Her chickens were dying. The CFIA refused to test them for avian flu | Go Public",
+      "channel": "CBC News",
+      "published": "2026-11-30T02:00:23+00:00"
     },
     {
       "id": "F2gim4tZcs4",
       "title": "Building the hours for my digital clock",
       "channel": "Ben Eater",
       "published": "2026-11-28T16:00:38+00:00"
-    },
-    {
-      "id": "s3wj8rWqsnY",
-      "title": "Political Pulse: Is Alto project a power overreach or in the national interest? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-11-28T15:31:02+00:00"
-    },
-    {
-      "id": "mAEDI1A4pr8",
-      "title": "Inside the northern maternity unit helping pregnant Inuit deliver close to home",
-      "channel": "CBC News",
-      "published": "2026-11-28T05:00:33+00:00"
-    },
-    {
-      "id": "CY1y424dq4E",
-      "title": "What to know as Black Friday kicks off the holiday shopping season | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-11-28T03:59:13+00:00"
-    },
-    {
-      "id": "3g_6IPLaB1s",
-      "title": "Will cellphone users save anything after CRTC crackdown on prohibited fees? | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-11-28T01:16:51+00:00"
-    },
-    {
-      "id": "BUYGA1tCuKA",
-      "title": "Minority rights groups vow to keep fighting against Quebec’s Bill 21 | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-11-28T00:53:48+00:00"
-    },
-    {
-      "id": "7U_wV93PN78",
-      "title": "After Bill 21 ruling, what's next for Quebec, Ottawa and Section 33? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-11-27T23:55:16+00:00"
-    },
-    {
-      "id": "7eGKCol_MtM",
-      "title": "'If you discriminate, I don’t like you': Kinew says Bill 21 targets minorities | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-11-27T23:48:47+00:00"
-    },
-    {
-      "id": "ob0icy4iSUE",
-      "title": "The Olympic Stadium’s roof is finally raised — and it took 6 days. What’s next?",
-      "channel": "CBC News",
-      "published": "2026-11-27T22:37:37+00:00"
-    },
-    {
-      "id": "nurmw5VIpHo",
-      "title": "Ottawa designates Mackenzie Valley Highway a project of national interest",
-      "channel": "CBC News",
-      "published": "2026-11-27T21:53:42+00:00"
     },
     {
       "id": "NhhNU5EHok4",
@@ -237,7 +261,7 @@
     },
     {
       "id": "qbsb9DpdZ6s",
-      "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
       "channel": "3Blue1Brown",
       "published": "2026-11-17T16:43:16+00:00"
     },
@@ -494,22 +518,10 @@
       "published": "2026-10-26T19:00:33+00:00"
     },
     {
-      "id": "cuXJ8hLcc2w",
-      "title": "Why Israeli Expats Are Flying Back to Vote",
-      "channel": "The New York Times",
-      "published": "2026-10-26T17:00:21+00:00"
-    },
-    {
       "id": "jNvyxJEtKx8",
       "title": "The infinite career - why we can't retire | FT Working It",
       "channel": "Financial Times",
       "published": "2026-10-26T06:45:25+00:00"
-    },
-    {
-      "id": "_t-8qel69PY",
-      "title": "Can the world still trust America?  | Martin Wolf on the US midterms | FT",
-      "channel": "Financial Times",
-      "published": "2026-10-24T04:00:04+00:00"
     },
     {
       "id": "eyZEqSPeMwg",
@@ -1083,7 +1095,7 @@
     },
     {
       "id": "GlYgs6v2YfU",
-      "title": "Cross-entropy: Compression ratios as loss functions | Compression & Intelligence, part 2",
+      "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
       "channel": "3Blue1Brown",
       "published": "2026-07-16T11:56:04+00:00"
     },
@@ -1281,7 +1293,7 @@
     },
     {
       "id": "l6DKRf-fAAM",
-      "title": "How to invent entropy | Compression & Intelligence, part 1",
+      "title": "How to invent entropy | Compression is Intelligence, part 1",
       "channel": "3Blue1Brown",
       "published": "2026-06-07T11:49:51+00:00"
     },
@@ -1892,12 +1904,6 @@
       "published": "2025-12-19T17:48:21+00:00"
     },
     {
-      "id": "kuMUquaeE6g",
-      "title": "Amplifying Invisible Motion",
-      "channel": "Steve Mould",
-      "published": "2025-12-18T23:51:27+00:00"
-    },
-    {
       "id": "z4_GxPHwqkA",
       "title": "Perfect Aircrete, Kitchen Ingredients.",
       "channel": "NightHawkInLight",
@@ -2094,12 +2100,6 @@
       "title": "Why Laplace transforms are so useful",
       "channel": "3Blue1Brown",
       "published": "2025-11-05T13:09:45+00:00"
-    },
-    {
-      "id": "DAX2_mPr9W8",
-      "title": "I was right about dishwasher pods, and now I can prove it",
-      "channel": "Technology Connections",
-      "published": "2025-11-04T18:07:43+00:00"
     },
     {
       "id": "0WNUwtD3zmY",
