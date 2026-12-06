@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-05T19:14:12.321Z",
+  "updated": "2026-12-06T19:16:07.423Z",
   "videos": [
     {
+      "id": "8u__j_Nf1l4",
+      "title": "Kara Swisher thinks Nvidia is overdue for a clean up",
+      "channel": "CBC News",
+      "published": "2026-12-06T18:00:12+00:00"
+    },
+    {
+      "id": "2In8WysmjSY",
+      "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
+      "channel": "CBC News",
+      "published": "2026-12-06T17:20:29+00:00"
+    },
+    {
+      "id": "v1wTndFxVHE",
+      "title": "12-year-old granted puberty blockers in parental dispute case in Quebec Superior Court",
+      "channel": "CBC News",
+      "published": "2026-12-06T15:38:26+00:00"
+    },
+    {
+      "id": "lO-EL0Rj8ZA",
+      "title": "Making a watch powered by the air",
+      "channel": "Works By Design",
+      "published": "2026-12-06T04:20:28+00:00"
+    },
+    {
+      "id": "cRZ_v-X8dBQ",
+      "title": "Making Hydrogen with Pulses Tobe Energy Podcast",
+      "channel": "Rowow",
+      "published": "2026-12-06T03:13:45+00:00"
+    },
+    {
+      "id": "VOMC5FY12BM",
+      "title": "What If the Fix Is Already in Your DNA? | NewLimit",
+      "channel": "S3",
+      "published": "2026-12-05T21:52:48+00:00"
+    },
+    {
+      "id": "XzX5cjREknY",
+      "title": "Fort Hood gunman Nidal Hasan executed by U.S. firing squad",
+      "channel": "CBC News",
+      "published": "2026-12-05T21:01:14+00:00"
+    },
+    {
       "id": "_wpj-7r_Exs",
-      "title": "A New Way to Achieve Nuclear Fusion",
+      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
       "channel": "Real Engineering",
       "published": "2026-12-05T16:00:06+00:00"
     },
@@ -78,30 +120,6 @@
       "title": "Inquiry report into Innu children in protective services makes 56 recommendations",
       "channel": "CBC News",
       "published": "2026-12-04T22:29:01+00:00"
-    },
-    {
-      "id": "bYs0YqMYFWA",
-      "title": "Rankin Inlet residents asked to conserve power amid freezing conditions",
-      "channel": "CBC News",
-      "published": "2026-12-04T22:12:10+00:00"
-    },
-    {
-      "id": "yDobw0l-53I",
-      "title": "Will we be drinking oilsands wastewater?",
-      "channel": "CBC News",
-      "published": "2026-12-04T19:35:03+00:00"
-    },
-    {
-      "id": "NIecrE5yV6k",
-      "title": "Former Trump adviser John Bolton sentenced to 6 months for mishandling classified material",
-      "channel": "CBC News",
-      "published": "2026-12-04T19:02:49+00:00"
-    },
-    {
-      "id": "_JxJMfAkHew",
-      "title": "Will the Senate amend Carney's controversial Bill C-39? What you should know",
-      "channel": "CBC News",
-      "published": "2026-12-04T17:48:00+00:00"
     },
     {
       "id": "wF_3V5OlWSw",
@@ -1610,12 +1628,6 @@
       "published": "2026-04-07T19:41:14+00:00"
     },
     {
-      "id": "IOHZ0bbkPg0",
-      "title": "THE GREATEST LIE (2026) | OFFICIAL SHORT FILM",
-      "channel": "S3",
-      "published": "2026-04-07T02:52:33+00:00"
-    },
-    {
       "id": "lJ4qE95lAXs",
       "title": "Tools, Glorious Tools! #12 - Ceramic Shell Investment Casting",
       "channel": "Clickspring",
@@ -1722,12 +1734,6 @@
       "title": "Simulated Mission To Patch a Leak in Mars Habitat Featuring Real Pressure Suits",
       "channel": "Cody'sLab",
       "published": "2026-03-06T18:31:57+00:00"
-    },
-    {
-      "id": "vx_uQVsYAuo",
-      "title": "Build a DIY Electrolysis Cell Cheap: Redox Flow Battery, Acid Production, Metal Recovery",
-      "channel": "Rowow",
-      "published": "2026-03-03T11:33:32+00:00"
     },
     {
       "id": "-eRT3yOvQkU",
