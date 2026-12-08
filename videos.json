@@ -1,23 +1,113 @@
 {
-  "updated": "2026-12-06T19:16:07.423Z",
+  "updated": "2026-12-08T00:30:31.179Z",
   "videos": [
     {
-      "id": "8u__j_Nf1l4",
-      "title": "Kara Swisher thinks Nvidia is overdue for a clean up",
+      "id": "IRFKCINWYDk",
+      "title": "Inuit leaders have historic meeting with PM, premiers. What did they accomplish? | Power & Politics",
       "channel": "CBC News",
-      "published": "2026-12-06T18:00:12+00:00"
+      "published": "2026-12-08T00:25:08+00:00"
     },
     {
-      "id": "2In8WysmjSY",
-      "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
+      "id": "UhyU2TBeyVo",
+      "title": "Premiers squabble ahead of first ministers' meeting | Power & Politics",
       "channel": "CBC News",
-      "published": "2026-12-06T17:20:29+00:00"
+      "published": "2026-12-08T00:04:05+00:00"
     },
     {
-      "id": "v1wTndFxVHE",
-      "title": "12-year-old granted puberty blockers in parental dispute case in Quebec Superior Court",
+      "id": "7Rot-XcO_NE",
+      "title": "Menopause pill complaints are pouring in. Will Health Canada tests resolve the mystery?",
       "channel": "CBC News",
-      "published": "2026-12-06T15:38:26+00:00"
+      "published": "2026-12-07T23:10:36+00:00"
+    },
+    {
+      "id": "otyZ_xVmbyg",
+      "title": "The costly 2027 mortgage renewal wave | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-07T20:53:40+00:00"
+    },
+    {
+      "id": "khu__Pmq-6U",
+      "title": "I tried to understand Anthropic's 'galactic' quantum threat | About That",
+      "channel": "CBC News",
+      "published": "2026-12-07T20:01:02+00:00"
+    },
+    {
+      "id": "BLtpKc1bYHA",
+      "title": "How safe is Canada from AI-driven cyberattacks? | The House",
+      "channel": "CBC News",
+      "published": "2026-12-07T19:20:58+00:00"
+    },
+    {
+      "id": "4RxrdbmG7j8",
+      "title": "Interac reports AI-assisted data breach",
+      "channel": "CBC News",
+      "published": "2026-12-07T18:45:49+00:00"
+    },
+    {
+      "id": "CE-w_qRoKX4",
+      "title": "If it's a popularity contest, Wab Kinew is winning | West of Centre",
+      "channel": "CBC News",
+      "published": "2026-12-07T18:21:23+00:00"
+    },
+    {
+      "id": "ch3k0d3Je34",
+      "title": "The secret history of B.C.'s gigantic golden larches",
+      "channel": "CBC News",
+      "published": "2026-12-07T17:29:22+00:00"
+    },
+    {
+      "id": "A_5xGnBny0k",
+      "title": "Stealth is so much weirder than I thought...",
+      "channel": "Veritasium",
+      "published": "2026-12-07T16:43:48+00:00"
+    },
+    {
+      "id": "2owocKSC4x0",
+      "title": "The Odyssey leads pack with 9 Golden Globe nominations",
+      "channel": "CBC News",
+      "published": "2026-12-07T15:59:41+00:00"
+    },
+    {
+      "id": "CUNBrWPC15Q",
+      "title": "She was denied travel to medical appointments. Now Veterans Affairs is reversing course",
+      "channel": "CBC News",
+      "published": "2026-12-07T14:13:42+00:00"
+    },
+    {
+      "id": "Zf1zSy-x7Jk",
+      "title": "PWHL stars ride the surge of demand for women’s sports collectibles",
+      "channel": "CBC News",
+      "published": "2026-12-07T14:09:39+00:00"
+    },
+    {
+      "id": "kVGVnDR_xTU",
+      "title": "The small Swedish town helping power the world | FT Energy Source",
+      "channel": "Financial Times",
+      "published": "2026-12-07T14:04:14+00:00"
+    },
+    {
+      "id": "1ZRVg_br6XI",
+      "title": "The microorganisms making mighty returns for metal miners | FT Rethink",
+      "channel": "Financial Times",
+      "published": "2026-12-07T04:52:45+00:00"
+    },
+    {
+      "id": "jQZLrXk_jN4",
+      "title": "Mystery shoppers tested 96 cellphone retailers. All failed | Go Public",
+      "channel": "CBC News",
+      "published": "2026-12-07T02:00:10+00:00"
+    },
+    {
+      "id": "ahdSrL1xWao",
+      "title": "37 years after the Polytechnique massacre, the fight to end violence against women continues",
+      "channel": "CBC News",
+      "published": "2026-12-07T00:51:00+00:00"
+    },
+    {
+      "id": "QyJ51dxDqjw",
+      "title": "Sunday Scrum | Will byelections decide Poilievre’s fate? Plus, Canada-U.S. trade",
+      "channel": "CBC News",
+      "published": "2026-12-07T00:00:16+00:00"
     },
     {
       "id": "lO-EL0Rj8ZA",
@@ -38,88 +128,16 @@
       "published": "2026-12-05T21:52:48+00:00"
     },
     {
-      "id": "XzX5cjREknY",
-      "title": "Fort Hood gunman Nidal Hasan executed by U.S. firing squad",
-      "channel": "CBC News",
-      "published": "2026-12-05T21:01:14+00:00"
-    },
-    {
       "id": "_wpj-7r_Exs",
       "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
       "channel": "Real Engineering",
       "published": "2026-12-05T16:00:06+00:00"
     },
     {
-      "id": "ubVjruFELjU",
-      "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
-      "channel": "CBC News",
-      "published": "2026-12-05T14:34:45+00:00"
-    },
-    {
-      "id": "CDSbS0zC3rM",
-      "title": "Militants attack Canadian-run mine in Pakistan, killing 5 people",
-      "channel": "CBC News",
-      "published": "2026-12-05T14:05:55+00:00"
-    },
-    {
-      "id": "Rj0-mgkgScw",
-      "title": "3 byelections are coming. Will Mark Carney’s popularity in Quebec wipe the NDP off the map?",
-      "channel": "CBC News",
-      "published": "2026-12-05T13:04:37+00:00"
-    },
-    {
       "id": "wf6RFPI14pc",
       "title": "Rocket Oxidizer From My Pee",
       "channel": "Hyperspace Pirate",
       "published": "2026-12-05T13:00:08+00:00"
-    },
-    {
-      "id": "U4MHJzjNCHY",
-      "title": "Hack of federal immigration system exposes personal data of 18,000 workers | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-05T03:19:34+00:00"
-    },
-    {
-      "id": "flALDaQdRG4",
-      "title": "Canada Post increasing stamp prices to $2 in 2027 | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-05T03:12:12+00:00"
-    },
-    {
-      "id": "96qcgKnU10M",
-      "title": "Canadian woodcarver hopes for breakthrough in U.S. trade talks | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-05T02:43:26+00:00"
-    },
-    {
-      "id": "e5OSkInBUlU",
-      "title": "Family of NHL prospect Matthew Mayich seeks $44.5M US against ASU | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-05T01:42:46+00:00"
-    },
-    {
-      "id": "jMptFqV64sw",
-      "title": "Did the Carney Liberals exhaust their political capital on C-39? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-05T00:33:08+00:00"
-    },
-    {
-      "id": "QPSRFxMCLi0",
-      "title": "Will the Senate fast-track Bill C-39 or stall it into 2027? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-04T23:49:01+00:00"
-    },
-    {
-      "id": "IVUxr84jMhc",
-      "title": "Canadians vote in 6 more byelections Monday. What's at stake for the parties? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-04T23:29:22+00:00"
-    },
-    {
-      "id": "J9Oiyf8z3TU",
-      "title": "Inquiry report into Innu children in protective services makes 56 recommendations",
-      "channel": "CBC News",
-      "published": "2026-12-04T22:29:01+00:00"
     },
     {
       "id": "wF_3V5OlWSw",
@@ -219,7 +237,7 @@
     },
     {
       "id": "WbM7GP7QoEM",
-      "title": "Scientists Said This Wave Was Impossible",
+      "title": "Are Rogue Waves Real?",
       "channel": "Veritasium",
       "published": "2026-11-25T14:00:52+00:00"
     },
@@ -542,12 +560,6 @@
       "published": "2026-10-31T12:50:48+00:00"
     },
     {
-      "id": "cG6iAcUZunA",
-      "title": "What’s the risk of political violence? | Martin Wolf on the US midterms | FT",
-      "channel": "Financial Times",
-      "published": "2026-10-31T05:00:22+00:00"
-    },
-    {
       "id": "VnyJW7-iWak",
       "title": "How Curry Barker Makes a Sad Face Terrifying in ‘Obsession’ | Anatomy of a Scene",
       "channel": "The New York Times",
@@ -582,12 +594,6 @@
       "title": "Patent Strategy in the Age of AI",
       "channel": "Dan Gelbart",
       "published": "2026-10-26T19:00:33+00:00"
-    },
-    {
-      "id": "jNvyxJEtKx8",
-      "title": "The infinite career - why we can't retire | FT Working It",
-      "channel": "Financial Times",
-      "published": "2026-10-26T06:45:25+00:00"
     },
     {
       "id": "eyZEqSPeMwg",
@@ -1416,12 +1422,6 @@
       "title": "This Startup is Solving Floods | Terranova",
       "channel": "S3",
       "published": "2026-05-30T16:00:11+00:00"
-    },
-    {
-      "id": "kS-CGkiPetQ",
-      "title": "Google Maps is unreasonably fast. Let me explain",
-      "channel": "Veritasium",
-      "published": "2026-05-30T14:46:43+00:00"
     },
     {
       "id": "1vs_WxC2Odo",
