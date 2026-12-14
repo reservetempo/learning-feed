@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-13T02:51:12.214Z",
+  "updated": "2026-12-14T02:27:48.265Z",
   "videos": [
+    {
+      "id": "f_R3TnmggRo",
+      "title": "Justin Trudeau remembers the legacy of Paul Martin",
+      "channel": "CBC News",
+      "published": "2026-12-14T02:24:49+00:00"
+    },
+    {
+      "id": "21kX0QbfPVU",
+      "title": "Sunday Scrum | Is the $477M Stellantis deal a gamble? Canada-India trade deal",
+      "channel": "CBC News",
+      "published": "2026-12-13T22:00:08+00:00"
+    },
+    {
+      "id": "kMYBzneUe6g",
+      "title": "G20 summit: Does Nvidia scandal force Trump to toughen up on China?",
+      "channel": "CBC News",
+      "published": "2026-12-13T20:00:16+00:00"
+    },
+    {
+      "id": "Q8F9wQNjVEM",
+      "title": "Should Canadians be concerned about new ties with India?",
+      "channel": "CBC News",
+      "published": "2026-12-13T18:00:12+00:00"
+    },
+    {
+      "id": "sacgkyWTtQg",
+      "title": "Serbian rescuers recover more bodies after deadly factory explosion",
+      "channel": "CBC News",
+      "published": "2026-12-13T15:28:53+00:00"
+    },
     {
       "id": "Rtuwq_mZwiA",
       "title": "Modi rally draws mix of support and protest in Toronto",
@@ -74,40 +104,10 @@
       "published": "2026-12-11T23:32:29+00:00"
     },
     {
-      "id": "sA0QrXSIdBw",
-      "title": "Ottawa, Ontario commit $477M to Stellantis to repurpose Brampton auto plant",
-      "channel": "CBC News",
-      "published": "2026-12-11T21:09:07+00:00"
-    },
-    {
-      "id": "ji7j8sxLowQ",
-      "title": "Is India really a 'trusted partner' to Canada? | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-11T19:27:03+00:00"
-    },
-    {
-      "id": "7o1dUyv9VMQ",
-      "title": "Will Conservatives ever win under Poilievre? | West of Centre",
-      "channel": "CBC News",
-      "published": "2026-12-11T19:08:45+00:00"
-    },
-    {
       "id": "5AR4RNu0478",
       "title": "ICE Doesn’t Authorize Officers to Chase Cars. They Do It Anyway.",
       "channel": "The New York Times",
       "published": "2026-12-11T17:35:55+00:00"
-    },
-    {
-      "id": "AZq-O-BoTEA",
-      "title": "Are Carney and Modi moving forward – or ignoring the past? | Front Burner",
-      "channel": "CBC News",
-      "published": "2026-12-11T15:09:48+00:00"
-    },
-    {
-      "id": "mmMXotxKsuA",
-      "title": "Stellantis auto plant sale reversed in 3-year deal with Unifor, Ontario, federal government",
-      "channel": "CBC News",
-      "published": "2026-12-11T14:18:55+00:00"
     },
     {
       "id": "8S4vcIaKVUI",
@@ -165,7 +165,7 @@
     },
     {
       "id": "lO-EL0Rj8ZA",
-      "title": "Making the World's First Watch That Runs on Air",
+      "title": "Making a New Power Source for Watches",
       "channel": "Works By Design",
       "published": "2026-12-06T04:20:28+00:00"
     },
