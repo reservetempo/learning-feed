@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-16T05:03:03.866Z",
+  "updated": "2026-12-16T20:16:02.252Z",
   "videos": [
+    {
+      "id": "hmTNXL5Pr1c",
+      "title": "Why your Christmas tree could cost more this year",
+      "channel": "CBC News",
+      "published": "2026-12-16T20:00:17+00:00"
+    },
+    {
+      "id": "0GBmzIux8uQ",
+      "title": "Controversial major projects bill passes Senate without amendments",
+      "channel": "CBC News",
+      "published": "2026-12-16T19:58:07+00:00"
+    },
+    {
+      "id": "iyh_JvfVslw",
+      "title": "AI surging at 'breathtaking speed,' says outgoing UN chief",
+      "channel": "CBC News",
+      "published": "2026-12-16T19:43:58+00:00"
+    },
+    {
+      "id": "W_WLdWSB_o0",
+      "title": "G20 leaders are breaking from Trump … and he seems OK with it?",
+      "channel": "CBC News",
+      "published": "2026-12-16T18:33:03+00:00"
+    },
+    {
+      "id": "TPf4-ZU7OIA",
+      "title": "Can Canada fix its immigration mistakes? | Cost of Living",
+      "channel": "CBC News",
+      "published": "2026-12-16T18:12:24+00:00"
+    },
+    {
+      "id": "clCGRIznpQs",
+      "title": "What Cuba’s Hunger Crisis Looks Like Under Trump’s Fuel Blockade",
+      "channel": "The New York Times",
+      "published": "2026-12-16T16:45:12+00:00"
+    },
+    {
+      "id": "7JjtSwfuteU",
+      "title": "AI companies sued by 4 states over ‘ultrahazardous activity’",
+      "channel": "CBC News",
+      "published": "2026-12-16T16:35:48+00:00"
+    },
+    {
+      "id": "hQBfP9iPLfI",
+      "title": "The end of Benjamin Netanyahu? | Front Burner",
+      "channel": "CBC News",
+      "published": "2026-12-16T15:29:39+00:00"
+    },
+    {
+      "id": "bpXV02I7CEc",
+      "title": "Australian PM urges AI safeguards after cyberattacks",
+      "channel": "CBC News",
+      "published": "2026-12-16T15:13:48+00:00"
+    },
     {
       "id": "W5_AO0A7uiw",
       "title": "Ottawa unveils action plan to tackle growing cybersecurity threats| Hanomansing Live",
@@ -44,58 +98,10 @@
       "published": "2026-12-15T19:18:44+00:00"
     },
     {
-      "id": "kdDYUQpb86c",
-      "title": "Canada, Mexico, Brazil to co-operate on climate, critical minerals after G20",
-      "channel": "CBC News",
-      "published": "2026-12-15T18:45:39+00:00"
-    },
-    {
-      "id": "7VSrV3-3Qu4",
-      "title": "Canadians' losses on gambling sites top $14.3B",
-      "channel": "CBC News",
-      "published": "2026-12-15T18:21:49+00:00"
-    },
-    {
-      "id": "2zR6AzZRmhY",
-      "title": "A Canadian Epstein survivor fights for greater transparency | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-15T18:14:22+00:00"
-    },
-    {
-      "id": "LlmdCloilIc",
-      "title": "Home sales fell 4.4% from October to November, CREA says",
-      "channel": "CBC News",
-      "published": "2026-12-15T17:23:50+00:00"
-    },
-    {
-      "id": "h6nUHLVizo8",
-      "title": "Fogo Island, N.L., power outage stretches into 4th day for some residents",
-      "channel": "CBC News",
-      "published": "2026-12-15T17:18:28+00:00"
-    },
-    {
-      "id": "ym4iExrauvk",
-      "title": "Maine Democrat vows to take on Trump's 'arbitrary' tariffs despite veto threat",
-      "channel": "CBC News",
-      "published": "2026-12-15T17:10:24+00:00"
-    },
-    {
-      "id": "hVaF7aa_cRw",
-      "title": "The political legacy of Paul Martin | Front Burner",
-      "channel": "CBC News",
-      "published": "2026-12-15T15:45:57+00:00"
-    },
-    {
       "id": "WH4E2UaiTiQ",
       "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
       "channel": "Practical Engineering",
       "published": "2026-12-15T14:00:01+00:00"
-    },
-    {
-      "id": "nIcBtxL1HyI",
-      "title": "Airplanes clip tails at N.Y.'s JFK airport",
-      "channel": "CBC News",
-      "published": "2026-12-15T13:45:47+00:00"
     },
     {
       "id": "djs-5CYAJ_0",
@@ -123,7 +129,7 @@
     },
     {
       "id": "5AR4RNu0478",
-      "title": "ICE Doesn’t Authorize Officers to Chase Cars. They Do It Anyway.",
+      "title": "Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.",
       "channel": "The New York Times",
       "published": "2026-12-11T17:35:55+00:00"
     },
@@ -558,12 +564,6 @@
       "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)",
       "channel": "Veritasium",
       "published": "2026-11-04T15:52:59+00:00"
-    },
-    {
-      "id": "Zdm1DoIV7SI",
-      "title": "What Men Actually Confess in a Legal Brothel",
-      "channel": "The New York Times",
-      "published": "2026-11-04T14:00:14+00:00"
     },
     {
       "id": "1ZCKszfKBOE",
