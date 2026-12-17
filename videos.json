@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-16T20:16:02.252Z",
+  "updated": "2026-12-17T17:13:27.991Z",
   "videos": [
+    {
+      "id": "LObygdmfA2c",
+      "title": "G20: Is the world ready to break from the U.S.? | Front Burner",
+      "channel": "CBC News",
+      "published": "2026-12-17T15:54:22+00:00"
+    },
+    {
+      "id": "sl08aKdxTF0",
+      "title": "Tech making war easier to start, harder to stop, says humanitarian group",
+      "channel": "CBC News",
+      "published": "2026-12-17T15:03:45+00:00"
+    },
+    {
+      "id": "672SjIh0Y70",
+      "title": "Trump vetoes bill requiring Epstein files' release",
+      "channel": "CBC News",
+      "published": "2026-12-17T13:02:48+00:00"
+    },
+    {
+      "id": "jJp5Kb74T2c",
+      "title": "How pensions ate everything | FT",
+      "channel": "Financial Times",
+      "published": "2026-12-17T12:45:27+00:00"
+    },
+    {
+      "id": "YzMVkmB8Nxg",
+      "title": "Escort 'Persian Baddie' believed to be behind extortions of wealthy clients | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-17T01:56:41+00:00"
+    },
+    {
+      "id": "_2l2rnBF0iU",
+      "title": "How much cash should you have in case of a cyberattack? | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-17T01:54:48+00:00"
+    },
+    {
+      "id": "gD3mUVJFcPE",
+      "title": "Canadian officials warn of growing threats as world is 'not at war or peace' | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-17T00:41:26+00:00"
+    },
+    {
+      "id": "NnvzRZRcqm4",
+      "title": "Bill C-39 is law. Unions are ready to fight | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-17T00:30:20+00:00"
+    },
+    {
+      "id": "NOaQvEawfIA",
+      "title": "Dominic LeBlanc explains why Canada is still waiting for a trade deal | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-16T23:38:32+00:00"
+    },
+    {
+      "id": "j2OwxOGwadU",
+      "title": "This solution defies* expectations",
+      "channel": "3Blue1Brown",
+      "published": "2026-12-16T22:51:55+00:00"
+    },
+    {
+      "id": "3dA0Kuu4YbQ",
+      "title": "CSIS flags possible Iranian links to recent Toronto shootings in annual security update",
+      "channel": "CBC News",
+      "published": "2026-12-16T21:30:02+00:00"
+    },
+    {
+      "id": "2qsFQFMmz6Q",
+      "title": "Israel ‘inadvertently’ strikes UN site in Syria, killing 4 peacekeepers",
+      "channel": "CBC News",
+      "published": "2026-12-16T21:11:55+00:00"
+    },
     {
       "id": "hmTNXL5Pr1c",
       "title": "Why your Christmas tree could cost more this year",
@@ -36,66 +108,6 @@
       "title": "What Cuba’s Hunger Crisis Looks Like Under Trump’s Fuel Blockade",
       "channel": "The New York Times",
       "published": "2026-12-16T16:45:12+00:00"
-    },
-    {
-      "id": "7JjtSwfuteU",
-      "title": "AI companies sued by 4 states over ‘ultrahazardous activity’",
-      "channel": "CBC News",
-      "published": "2026-12-16T16:35:48+00:00"
-    },
-    {
-      "id": "hQBfP9iPLfI",
-      "title": "The end of Benjamin Netanyahu? | Front Burner",
-      "channel": "CBC News",
-      "published": "2026-12-16T15:29:39+00:00"
-    },
-    {
-      "id": "bpXV02I7CEc",
-      "title": "Australian PM urges AI safeguards after cyberattacks",
-      "channel": "CBC News",
-      "published": "2026-12-16T15:13:48+00:00"
-    },
-    {
-      "id": "W5_AO0A7uiw",
-      "title": "Ottawa unveils action plan to tackle growing cybersecurity threats| Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-16T02:17:48+00:00"
-    },
-    {
-      "id": "ek8fiTvUHWg",
-      "title": "Toronto police identify suspect in shooting that left American man dead | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-16T01:20:00+00:00"
-    },
-    {
-      "id": "acyHTEOKSbw",
-      "title": "Trump accuses Canada of ‘ripping us off’ as G20 summit wraps up in Florida | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-16T01:01:00+00:00"
-    },
-    {
-      "id": "CSXS9fcdCfE",
-      "title": "Fans line up for early Montreal screening of Dune: Part Three with director Denis Villeneuve",
-      "channel": "CBC News",
-      "published": "2026-12-16T00:40:32+00:00"
-    },
-    {
-      "id": "3Swep07bym4",
-      "title": "U.S. trade rep says deal with Canada at the '5- yard line' | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-16T00:37:57+00:00"
-    },
-    {
-      "id": "YHUVPsVShb0",
-      "title": "Churchill Falls deal to be reviewed further after damning report, says NL Premier | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-16T00:22:27+00:00"
-    },
-    {
-      "id": "s3ZUnpofTQM",
-      "title": "Life at the end of the pipeline: Ontario’s ‘chemical valley’divided over oil industry",
-      "channel": "CBC News",
-      "published": "2026-12-15T19:18:44+00:00"
     },
     {
       "id": "WH4E2UaiTiQ",
@@ -588,12 +600,6 @@
       "title": "Windows Are Absurd",
       "channel": "Practical Engineering",
       "published": "2026-11-03T14:00:39+00:00"
-    },
-    {
-      "id": "_d3nhkmuXz4",
-      "title": "Why nuclear power could be key to colonising the moon | FT Rethink",
-      "channel": "Financial Times",
-      "published": "2026-11-03T04:01:44+00:00"
     },
     {
       "id": "BuRyQYf03xA",
@@ -2382,12 +2388,6 @@
       "title": "This Spin-Casting Machine Wants to Kill Me",
       "channel": "BPS.space",
       "published": "2025-08-29T21:42:54+00:00"
-    },
-    {
-      "id": "itRV2jEtV8Q",
-      "title": "Simulating and understanding phase change | Guest video by Vilas Winstein",
-      "channel": "3Blue1Brown",
-      "published": "2025-08-28T14:00:47+00:00"
     },
     {
       "id": "s-41UF02vrU",
