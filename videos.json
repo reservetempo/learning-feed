@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-18T16:46:27.263Z",
+  "updated": "2026-12-19T15:54:04.683Z",
   "videos": [
+    {
+      "id": "3edb4xqo-k4",
+      "title": "Why Solar Won't Work on the Moon",
+      "channel": "Real Engineering",
+      "published": "2026-12-19T15:00:10+00:00"
+    },
+    {
+      "id": "6iawCV3VHDM",
+      "title": "The island that disappeared, then reappeared, is disintegrating | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-19T01:29:49+00:00"
+    },
+    {
+      "id": "w9R_0u4JFSA",
+      "title": "What we know about the U.S. fugitive who flew a plane to Quebec | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-19T01:21:53+00:00"
+    },
+    {
+      "id": "dvAh53uKVM0",
+      "title": "Are you getting a different price than everyone else? | About That",
+      "channel": "CBC News",
+      "published": "2026-12-19T00:29:33+00:00"
+    },
+    {
+      "id": "yAHpfkDq_ys",
+      "title": "Why is Ontario pushing PM Carney directly to change the Criminal Code? | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-19T00:15:18+00:00"
+    },
+    {
+      "id": "NNMkmLBSycM",
+      "title": "Carney says he's open to reviewing his major projects bill | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-19T00:01:27+00:00"
+    },
+    {
+      "id": "f1jpoCSf-38",
+      "title": "Luigi Mangione sentenced to more than 35 years in killing of health-care CEO",
+      "channel": "CBC News",
+      "published": "2026-12-18T22:12:10+00:00"
+    },
+    {
+      "id": "ZE1z-gHxdLc",
+      "title": "Mexico's bloody cartel civil war reaches tourist hotspot",
+      "channel": "CBC News",
+      "published": "2026-12-18T22:00:33+00:00"
+    },
+    {
+      "id": "fZ0L99ZY2Dw",
+      "title": "U.S. Democrats pledge to hold Trump accountable with majorities in both houses",
+      "channel": "CBC News",
+      "published": "2026-12-18T20:53:10+00:00"
+    },
+    {
+      "id": "4LZueNE5taQ",
+      "title": "Howard Lutnick shifts blame over Nvidia chips reaching China | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-18T19:32:10+00:00"
+    },
+    {
+      "id": "rdXzk8lrYz0",
+      "title": "U.S. Senate passes farm bill affecting Canadian beef farmers",
+      "channel": "CBC News",
+      "published": "2026-12-18T19:22:38+00:00"
+    },
+    {
+      "id": "FqrTqsPPm5E",
+      "title": "'We are Jacky': Mourners gather for funeral of Chinese man beaten in NYC subway station",
+      "channel": "CBC News",
+      "published": "2026-12-18T19:16:02+00:00"
+    },
+    {
+      "id": "JPCiYsozBwY",
+      "title": "‘Dunesday’ brings Barbenheimer-style box office battle",
+      "channel": "CBC News",
+      "published": "2026-12-18T19:11:57+00:00"
+    },
+    {
+      "id": "zhRCDv2Du7s",
+      "title": "Inside a Charlottetown housing co-op: affordability and a sense of belonging | Creator Network",
+      "channel": "CBC News",
+      "published": "2026-12-18T17:31:32+00:00"
+    },
     {
       "id": "UoqokzyLwd0",
       "title": "Supreme Court rules arbitrary police stops violate Charter rights",
@@ -20,32 +104,8 @@
       "published": "2026-12-18T16:00:33+00:00"
     },
     {
-      "id": "KZYVGJjFvdA",
-      "title": "Steven Guilbeault on Carney's climate letdown | Front Burner",
-      "channel": "CBC News",
-      "published": "2026-12-18T14:54:07+00:00"
-    },
-    {
-      "id": "FZ3HBD32SSM",
-      "title": "U.K. to abolish its House of Lords, says PM",
-      "channel": "CBC News",
-      "published": "2026-12-18T14:45:12+00:00"
-    },
-    {
-      "id": "hP1yjVhXC2o",
-      "title": "These students made Christmas cards for seniors. The reaction says it all",
-      "channel": "CBC News",
-      "published": "2026-12-18T13:03:22+00:00"
-    },
-    {
-      "id": "o4F8j8a364g",
-      "title": "Exposing the Nigerian student behind a global AI scam | Visual investigations",
-      "channel": "CBC News",
-      "published": "2026-12-18T13:00:19+00:00"
-    },
-    {
       "id": "rG3cSEgU3jo",
-      "title": "What Does Pure Potassium Actually Look Like?",
+      "title": "I Purified Potassium by Boiling It",
       "channel": "Advanced Tinkering",
       "published": "2026-12-18T13:00:18+00:00"
     },
@@ -56,64 +116,10 @@
       "published": "2026-12-18T03:41:05+00:00"
     },
     {
-      "id": "C37laBmhryQ",
-      "title": "'Do not empty bank accounts': How to prepare financially for a cyberattack | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-18T01:30:01+00:00"
-    },
-    {
-      "id": "5mUugaJHAXw",
-      "title": "Should we all be preppers?",
-      "channel": "CBC News",
-      "published": "2026-12-18T00:57:54+00:00"
-    },
-    {
-      "id": "3pzx5tNU-uE",
-      "title": "U.S. ambassador warns Canadians must take 50% tariff threat seriously | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-17T23:57:10+00:00"
-    },
-    {
-      "id": "K5xd5nj93qQ",
-      "title": "Is the Senate Centrist Coalition just another Liberal caucus? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-17T23:53:24+00:00"
-    },
-    {
-      "id": "stZCfc4tQu8",
-      "title": "'Nothing in this legislation removes a worker's right to strike': Hajdu on C-39 | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-17T23:50:45+00:00"
-    },
-    {
       "id": "rZwuDOaWbCc",
-      "title": "Silicon Bugs Are Forever",
+      "title": "I made a chip. I also made mistakes.",
       "channel": "Breaking Taps",
       "published": "2026-12-17T22:37:19+00:00"
-    },
-    {
-      "id": "kFFsXFYksfM",
-      "title": "Carney fined $100 for delayed disclosure of friendship with Telesat CEO",
-      "channel": "CBC News",
-      "published": "2026-12-17T22:19:18+00:00"
-    },
-    {
-      "id": "X0ZwWKt6kMI",
-      "title": "'Smuggling happens': Lutnick defends his department's role in Nvidia scandal",
-      "channel": "CBC News",
-      "published": "2026-12-17T21:40:57+00:00"
-    },
-    {
-      "id": "oZTo20G7izM",
-      "title": "'Victory for everybody': Epstein survivor reacts as U.S. Senate overturns Trump veto",
-      "channel": "CBC News",
-      "published": "2026-12-17T21:22:58+00:00"
-    },
-    {
-      "id": "caa5wXZnJaI",
-      "title": "How should Canadians prepare for possible AI cyberattacks? | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-17T19:17:44+00:00"
     },
     {
       "id": "jJp5Kb74T2c",
@@ -1974,12 +1980,6 @@
       "title": "Recreating ICE Spy Tech Was WAY Too Easy",
       "channel": "The Thought Emporium",
       "published": "2025-12-23T19:00:55+00:00"
-    },
-    {
-      "id": "SMJMYyszflM",
-      "title": "How We Built the ISS - Part 2",
-      "channel": "Real Engineering",
-      "published": "2025-12-20T17:14:18+00:00"
     },
     {
       "id": "6Xx1GXjRbMk",
