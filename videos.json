@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-19T15:54:04.683Z",
+  "updated": "2026-12-20T16:08:07.456Z",
   "videos": [
+    {
+      "id": "5qQhDUTMKBY",
+      "title": "Vancouver celebrates Whitecaps' MLS Cup championship",
+      "channel": "CBC News",
+      "published": "2026-12-19T23:06:24+00:00"
+    },
+    {
+      "id": "VbhD_f5c0Ic",
+      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
+      "channel": "CBC News",
+      "published": "2026-12-19T20:17:42+00:00"
+    },
+    {
+      "id": "pofsHXUo2DQ",
+      "title": "The Shipping Container Factory that Makes Houses | Cuby",
+      "channel": "S3",
+      "published": "2026-12-19T17:00:39+00:00"
+    },
+    {
+      "id": "aBmDvEE8uRg",
+      "title": "China cancels Dune: Part Three premiere, early screenings over Dalai Lama link",
+      "channel": "CBC News",
+      "published": "2026-12-19T16:59:08+00:00"
+    },
     {
       "id": "3edb4xqo-k4",
       "title": "Why Solar Won't Work on the Moon",
@@ -78,24 +102,6 @@
       "title": "‘Dunesday’ brings Barbenheimer-style box office battle",
       "channel": "CBC News",
       "published": "2026-12-18T19:11:57+00:00"
-    },
-    {
-      "id": "zhRCDv2Du7s",
-      "title": "Inside a Charlottetown housing co-op: affordability and a sense of belonging | Creator Network",
-      "channel": "CBC News",
-      "published": "2026-12-18T17:31:32+00:00"
-    },
-    {
-      "id": "UoqokzyLwd0",
-      "title": "Supreme Court rules arbitrary police stops violate Charter rights",
-      "channel": "CBC News",
-      "published": "2026-12-18T16:21:02+00:00"
-    },
-    {
-      "id": "wMRjvKJ4Jm4",
-      "title": "Alberta MPs spar over trade, tariffs and Canada's future | West of Centre",
-      "channel": "CBC News",
-      "published": "2026-12-18T16:07:22+00:00"
     },
     {
       "id": "mJ6DNy4V2wo",
@@ -1095,7 +1101,7 @@
     },
     {
       "id": "J1WoNuemKOg",
-      "title": "This is what a total solar eclipse looks like from space",
+      "title": "Why do shadows look so weird during a total solar eclipse?",
       "channel": "Veritasium",
       "published": "2026-08-17T14:30:16+00:00"
     },
@@ -1572,12 +1578,6 @@
       "title": "Unusual shop tips Part 2",
       "channel": "Dan Gelbart",
       "published": "2026-04-28T20:24:50+00:00"
-    },
-    {
-      "id": "oLA_vbpxblY",
-      "title": "The SpaceX of the Ocean | Ulysses",
-      "channel": "S3",
-      "published": "2026-04-25T16:01:18+00:00"
     },
     {
       "id": "FYMdllTCrc0",
