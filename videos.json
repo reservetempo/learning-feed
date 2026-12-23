@@ -1,101 +1,107 @@
 {
-  "updated": "2026-12-22T17:57:46.565Z",
+  "updated": "2026-12-23T17:53:31.017Z",
   "videos": [
+    {
+      "id": "g6IPC4r9Ac0",
+      "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv: foreign affairs minister",
+      "channel": "CBC News",
+      "published": "2026-12-23T17:51:56+00:00"
+    },
+    {
+      "id": "9bL9wFgg9eo",
+      "title": "Is the NFL getting too greedy? | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-23T17:09:47+00:00"
+    },
+    {
+      "id": "U9cwB3l9uoY",
+      "title": "Canada's real GDP up 0.2 per cent in October: StatCan",
+      "channel": "CBC News",
+      "published": "2026-12-23T16:38:29+00:00"
+    },
+    {
+      "id": "Gyk-ifBt6eQ",
+      "title": "Pentagon bars Canada from 2 low-level military exercises: Canadian general",
+      "channel": "CBC News",
+      "published": "2026-12-23T15:57:09+00:00"
+    },
+    {
+      "id": "j1ok4jCjoyw",
+      "title": "The Images That Stayed With Us | 2026 Year in NYT Photos",
+      "channel": "The New York Times",
+      "published": "2026-12-23T15:00:40+00:00"
+    },
+    {
+      "id": "34af2hp5Rzs",
+      "title": "Russian forces strike Ukraine ahead of Christmas ceasefire",
+      "channel": "CBC News",
+      "published": "2026-12-23T14:45:48+00:00"
+    },
+    {
+      "id": "tc9-_Y30fds",
+      "title": "Behind the scenes working as a journalist in Washington",
+      "channel": "CBC News",
+      "published": "2026-12-23T14:00:39+00:00"
+    },
+    {
+      "id": "G1urYPKVTbQ",
+      "title": "She lost her daughter in a crash. Now she's urging others to drive sober",
+      "channel": "CBC News",
+      "published": "2026-12-23T13:02:01+00:00"
+    },
+    {
+      "id": "DiGlIAPqiGg",
+      "title": "'It hurts a lot,' says Canadian hockey player about generic jerseys | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-23T01:57:20+00:00"
+    },
+    {
+      "id": "z2nHacwIfZ0",
+      "title": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-23T01:25:38+00:00"
+    },
+    {
+      "id": "x1bTkdlKpTc",
+      "title": "What conversations are political parties having this Christmas? | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-23T00:20:02+00:00"
+    },
+    {
+      "id": "5GCNTX6taIo",
+      "title": "Canada pledges nearly $1B in new financial support to Ukraine | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-22T22:55:51+00:00"
+    },
+    {
+      "id": "S4-LCaGkhyY",
+      "title": "Why airport workers are protesting privatization plans | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-22T22:03:25+00:00"
+    },
+    {
+      "id": "mG9_6GIWchY",
+      "title": "SpaceX starship, flight 16 returns to launch pad successfully",
+      "channel": "CBC News",
+      "published": "2026-12-22T21:00:09+00:00"
+    },
+    {
+      "id": "xnCXxyZIzKA",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time",
+      "channel": "CBC News",
+      "published": "2026-12-22T19:14:04+00:00"
+    },
+    {
+      "id": "mTpX-Utcyas",
+      "title": "Two major winter storms hit parts of Canada with heavy snow and damaging winds",
+      "channel": "CBC News",
+      "published": "2026-12-22T18:25:59+00:00"
+    },
     {
       "id": "zJhxwS2OgvA",
       "title": "We Built Something Drones Should Be Afraid Of...",
       "channel": "Tech Ingredients",
       "published": "2026-12-22T17:00:10+00:00"
-    },
-    {
-      "id": "W8rX7oh_I3o",
-      "title": "Who needs Santa? Adults are buying their own toys now | Cost of Living",
-      "channel": "CBC News",
-      "published": "2026-12-22T15:22:32+00:00"
-    },
-    {
-      "id": "c7dL9eQx6Ls",
-      "title": "U.S. House approves legislation to tighten AI export controls",
-      "channel": "CBC News",
-      "published": "2026-12-22T14:22:44+00:00"
-    },
-    {
-      "id": "fQKiKOmkGSI",
-      "title": "More training urged for alert that helps find missing vulnerable people in P.E.I.",
-      "channel": "CBC News",
-      "published": "2026-12-22T13:57:33+00:00"
-    },
-    {
-      "id": "EE89_n1hXWE",
-      "title": "Why OpenAI shut down test model after it staged wedding, created 'daughter' | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-22T01:56:40+00:00"
-    },
-    {
-      "id": "SxvCcW-8lEo",
-      "title": "Major winter storm brings as much as 70 cm of snow to Newfoundland | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-22T01:51:45+00:00"
-    },
-    {
-      "id": "A0ZlnXbBIZ0",
-      "title": "Is AI-driven cyber chaos the new normal? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-22T00:00:59+00:00"
-    },
-    {
-      "id": "OQKfzNOFz8g",
-      "title": "A message from U.S. President Donald Trump's point man in Ottawa | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-21T23:58:52+00:00"
-    },
-    {
-      "id": "CvIOMk1utho",
-      "title": "Why online casino games are gambling's 'golden goose' | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-21T21:44:05+00:00"
-    },
-    {
-      "id": "P0Ed4_JSMAc",
-      "title": "British man gets life sentence for drugging, raping wife",
-      "channel": "CBC News",
-      "published": "2026-12-21T20:02:09+00:00"
-    },
-    {
-      "id": "1gN4H1l-bN4",
-      "title": "Some Ontario ski resorts delay opening amid mild temperatures, lack of snow",
-      "channel": "CBC News",
-      "published": "2026-12-21T19:44:44+00:00"
-    },
-    {
-      "id": "Kr2Ekv4PKw4",
-      "title": "A map, a plan and cash: Canada's advice for digital shutdown | The House",
-      "channel": "CBC News",
-      "published": "2026-12-21T18:47:35+00:00"
-    },
-    {
-      "id": "Rhp2Z6FGspg",
-      "title": "The bite-sized, raunchy world of microdramas | Front Burner",
-      "channel": "CBC News",
-      "published": "2026-12-21T16:29:22+00:00"
-    },
-    {
-      "id": "qQU7sVfRxXQ",
-      "title": "Are Canadians in for more cyberattacks in 2027?",
-      "channel": "CBC News",
-      "published": "2026-12-21T16:26:18+00:00"
-    },
-    {
-      "id": "O47H-yVyG2Y",
-      "title": "How a new U.S. college cap on international athletes could impact Canadians",
-      "channel": "CBC News",
-      "published": "2026-12-21T14:06:11+00:00"
-    },
-    {
-      "id": "0l6vwzb34ww",
-      "title": "COVID hit this seniors home before Christmas. Then the community stepped up",
-      "channel": "CBC News",
-      "published": "2026-12-21T13:39:06+00:00"
     },
     {
       "id": "pofsHXUo2DQ",
@@ -111,7 +117,7 @@
     },
     {
       "id": "mJ6DNy4V2wo",
-      "title": "Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’ | Anatomy of a Scene",
+      "title": "Villeneuve on Robert Pattinson and Zendaya’s Desert Scene in ‘Dune: Part Three’ | Anatomy of a Scene",
       "channel": "The New York Times",
       "published": "2026-12-18T16:00:33+00:00"
     },
@@ -546,12 +552,6 @@
       "title": "Videos Show Critical Policing Errors in Fatal Shooting of Toddler in Mississippi",
       "channel": "The New York Times",
       "published": "2026-11-11T15:00:30+00:00"
-    },
-    {
-      "id": "Ja-dswx7SXE",
-      "title": "How ICE Raids Helped Flip a Kansas County Blue",
-      "channel": "The New York Times",
-      "published": "2026-11-10T15:00:35+00:00"
     },
     {
       "id": "Pc_jLYeWnJw",
