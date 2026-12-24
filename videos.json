@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-23T17:53:31.017Z",
+  "updated": "2026-12-24T17:42:45.049Z",
   "videos": [
+    {
+      "id": "bHwQnxZJp9Y",
+      "title": "Who was naughty and who was nice in Alberta politics | West of Centre",
+      "channel": "CBC News",
+      "published": "2026-12-24T15:00:37+00:00"
+    },
+    {
+      "id": "zrzS_6IOfQg",
+      "title": "This Regina wish-list program helps facilitate Christmas gift donations from strangers",
+      "channel": "CBC News",
+      "published": "2026-12-24T14:51:08+00:00"
+    },
+    {
+      "id": "hxjzDraPGak",
+      "title": "Some Canadian banks running low on cash amid cyberattack concerns",
+      "channel": "CBC News",
+      "published": "2026-12-24T14:44:12+00:00"
+    },
+    {
+      "id": "Cv4TAnJEOos",
+      "title": "I Put a Full-Color E-Ink Screen in a Christmas Bauble",
+      "channel": "Carl Bugeja",
+      "published": "2026-12-24T14:39:49+00:00"
+    },
+    {
+      "id": "rIZxoh_jdOE",
+      "title": "Alberta politics in 2026: Who was naughty and who was nice? | West of Centre",
+      "channel": "CBC News",
+      "published": "2026-12-24T14:00:30+00:00"
+    },
+    {
+      "id": "tiXJFCT3cAM",
+      "title": "Why old tech is making a comeback | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-24T14:00:29+00:00"
+    },
+    {
+      "id": "j7wnU8baEGE",
+      "title": "The SpaceX moonshot | FT Film",
+      "channel": "Financial Times",
+      "published": "2026-12-24T06:00:04+00:00"
+    },
+    {
+      "id": "uaO5IB2KSx4",
+      "title": "Canadian Blood Services hit by cyberattack | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-24T02:12:05+00:00"
+    },
+    {
+      "id": "mUSXH-88RFs",
+      "title": "'It's useless': Ukrainian journalist on Christmas ceasefire | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-24T02:02:14+00:00"
+    },
+    {
+      "id": "y4MuRueLddI",
+      "title": "The top five political newsmakers of 2026 | Power & Politics",
+      "channel": "CBC News",
+      "published": "2026-12-23T22:00:01+00:00"
+    },
+    {
+      "id": "_yaU_k3y2Kk",
+      "title": "‘He’s the personification of cool,’ says Canadian director who worked with Clint Eastwood",
+      "channel": "CBC News",
+      "published": "2026-12-23T19:26:02+00:00"
+    },
+    {
+      "id": "0d55jnYxPho",
+      "title": "How SNAP Cuts Left This Family Without Support at Christmas",
+      "channel": "The New York Times",
+      "published": "2026-12-23T18:30:01+00:00"
+    },
     {
       "id": "g6IPC4r9Ac0",
       "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv: foreign affairs minister",
@@ -42,60 +114,6 @@
       "title": "Behind the scenes working as a journalist in Washington",
       "channel": "CBC News",
       "published": "2026-12-23T14:00:39+00:00"
-    },
-    {
-      "id": "G1urYPKVTbQ",
-      "title": "She lost her daughter in a crash. Now she's urging others to drive sober",
-      "channel": "CBC News",
-      "published": "2026-12-23T13:02:01+00:00"
-    },
-    {
-      "id": "DiGlIAPqiGg",
-      "title": "'It hurts a lot,' says Canadian hockey player about generic jerseys | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-23T01:57:20+00:00"
-    },
-    {
-      "id": "z2nHacwIfZ0",
-      "title": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-23T01:25:38+00:00"
-    },
-    {
-      "id": "x1bTkdlKpTc",
-      "title": "What conversations are political parties having this Christmas? | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-23T00:20:02+00:00"
-    },
-    {
-      "id": "5GCNTX6taIo",
-      "title": "Canada pledges nearly $1B in new financial support to Ukraine | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-22T22:55:51+00:00"
-    },
-    {
-      "id": "S4-LCaGkhyY",
-      "title": "Why airport workers are protesting privatization plans | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-22T22:03:25+00:00"
-    },
-    {
-      "id": "mG9_6GIWchY",
-      "title": "SpaceX starship, flight 16 returns to launch pad successfully",
-      "channel": "CBC News",
-      "published": "2026-12-22T21:00:09+00:00"
-    },
-    {
-      "id": "xnCXxyZIzKA",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time",
-      "channel": "CBC News",
-      "published": "2026-12-22T19:14:04+00:00"
-    },
-    {
-      "id": "mTpX-Utcyas",
-      "title": "Two major winter storms hit parts of Canada with heavy snow and damaging winds",
-      "channel": "CBC News",
-      "published": "2026-12-22T18:25:59+00:00"
     },
     {
       "id": "zJhxwS2OgvA",
@@ -548,12 +566,6 @@
       "published": "2026-11-11T16:10:56+00:00"
     },
     {
-      "id": "owO_lyMZC6I",
-      "title": "Videos Show Critical Policing Errors in Fatal Shooting of Toddler in Mississippi",
-      "channel": "The New York Times",
-      "published": "2026-11-11T15:00:30+00:00"
-    },
-    {
       "id": "Pc_jLYeWnJw",
       "title": "What Happens When You Perfectly Match a Grant",
       "channel": "Rowow",
@@ -564,12 +576,6 @@
       "title": "My First Mistake as an Engineer",
       "channel": "Practical Engineering",
       "published": "2026-11-10T14:00:20+00:00"
-    },
-    {
-      "id": "uVcqgwWvWUw",
-      "title": "UK Defence Secretary Wes Streeting on the challenges and threats Britain faces | FT Interview",
-      "channel": "Financial Times",
-      "published": "2026-11-10T06:00:33+00:00"
     },
     {
       "id": "xod_mCN-K38",
@@ -774,12 +780,6 @@
       "title": "Slow-motion frogs are goofier than I expected",
       "channel": "AlphaPhoenix",
       "published": "2026-10-06T10:00:17+00:00"
-    },
-    {
-      "id": "I_zX384p_zk",
-      "title": "Russian Hypersonic Missile Seeker Antenna   Part IV 05",
-      "channel": "Failed EW Engineer",
-      "published": "2026-10-06T00:26:41+00:00"
     },
     {
       "id": "yC2tx5x6vOY",
@@ -2280,6 +2280,12 @@
       "title": "How I recreated the Golden Gate Bridge (historical research + 3D modeling)",
       "channel": "Animagraffs",
       "published": "2025-10-01T23:14:15+00:00"
+    },
+    {
+      "id": "9e8JbnP6zck",
+      "title": "Introduction to Crosseye Jamming Part IA   A Crosseye Demonstration 01",
+      "channel": "Failed EW Engineer",
+      "published": "2025-10-01T16:08:41+00:00"
     },
     {
       "id": "IQWWa9hedOo",
@@ -3900,12 +3906,6 @@
       "title": "Firelaser v1: My longest burning handheld lightsaber yet",
       "channel": "Excessive Overkill",
       "published": "2022-07-14T21:34:11+00:00"
-    },
-    {
-      "id": "oe-3H8u-2eM",
-      "title": "How i made a PCB-Actuator Driver",
-      "channel": "Carl Bugeja",
-      "published": "2022-07-14T13:26:58+00:00"
     },
     {
       "id": "0yB_h_wFkh4",
