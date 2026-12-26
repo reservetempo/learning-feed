@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-25T17:43:06.461Z",
+  "updated": "2026-12-26T16:51:34.465Z",
   "videos": [
     {
+      "id": "MiDK4Bap7KA",
+      "title": "Finland reports suspected Russian airspace breach as Moscow strikes Kyiv",
+      "channel": "CBC News",
+      "published": "2026-12-26T16:29:15+00:00"
+    },
+    {
+      "id": "NJbIUpolbIE",
+      "title": "5 DIY Supermaterials, Made Better.",
+      "channel": "NightHawkInLight",
+      "published": "2026-12-26T15:55:34+00:00"
+    },
+    {
+      "id": "Cp9Lg92BAzI",
+      "title": "Dissolving Glass and Metal With Bananas",
+      "channel": "Hyperspace Pirate",
+      "published": "2026-12-26T13:00:26+00:00"
+    },
+    {
+      "id": "kiz4fyMYMvU",
+      "title": "How wild is The Debut? Just ask actress Julianne Moore",
+      "channel": "CBC News",
+      "published": "2026-12-25T19:43:08+00:00"
+    },
+    {
+      "id": "a2B5r-nzjrE",
+      "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+      "channel": "CBC News",
+      "published": "2026-12-25T19:39:32+00:00"
+    },
+    {
       "id": "XhxgnM3QQVk",
-      "title": "Rechargeable batteries aren't new, but these things sure are",
+      "title": "Batteries are really good now",
       "channel": "Technology Connections",
       "published": "2026-12-25T15:19:46+00:00"
     },
@@ -57,7 +87,7 @@
     },
     {
       "id": "Cv4TAnJEOos",
-      "title": "I Put a Full-Color E-Ink Screen in a Christmas Bauble",
+      "title": "I Put a 6-Color E-Ink Display in a Christmas Bauble",
       "channel": "Carl Bugeja",
       "published": "2026-12-24T14:39:49+00:00"
     },
@@ -92,28 +122,10 @@
       "published": "2026-12-24T02:02:14+00:00"
     },
     {
-      "id": "y4MuRueLddI",
-      "title": "The top five political newsmakers of 2026 | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-23T22:00:01+00:00"
-    },
-    {
-      "id": "_yaU_k3y2Kk",
-      "title": "‘He’s the personification of cool,’ says Canadian director who worked with Clint Eastwood",
-      "channel": "CBC News",
-      "published": "2026-12-23T19:26:02+00:00"
-    },
-    {
       "id": "0d55jnYxPho",
       "title": "How SNAP Cuts Left This Family Without Support at Christmas",
       "channel": "The New York Times",
       "published": "2026-12-23T18:30:01+00:00"
-    },
-    {
-      "id": "g6IPC4r9Ac0",
-      "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv: foreign affairs minister",
-      "channel": "CBC News",
-      "published": "2026-12-23T17:51:56+00:00"
     },
     {
       "id": "j1ok4jCjoyw",
@@ -1784,12 +1796,6 @@
       "published": "2026-03-09T00:12:35+00:00"
     },
     {
-      "id": "mCLPCMgDScI",
-      "title": "Making a 3d-printed Underwater Dive Helmet With A Floating Air Supply",
-      "channel": "Hyperspace Pirate",
-      "published": "2026-03-08T14:13:47+00:00"
-    },
-    {
       "id": "d3nuepnbmC4",
       "title": "FPGAs Aren’t Processors (Unless You Want Them to Be) || FPGA Deep Dive and Use",
       "channel": "Excessive Overkill",
@@ -3402,12 +3408,6 @@
       "title": "This Car Travels Farther Than You Push It",
       "channel": "Tom Stanton",
       "published": "2024-03-15T19:10:00+00:00"
-    },
-    {
-      "id": "83SAOyb8mQY",
-      "title": "Making Opals for Free Air Conditioning",
-      "channel": "NightHawkInLight",
-      "published": "2024-03-15T16:00:08+00:00"
     },
     {
       "id": "hP7CDg0id4I",
