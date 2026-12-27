@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26T16:51:34.465Z",
+  "updated": "2026-12-27T17:22:32.111Z",
   "videos": [
+    {
+      "id": "7j1UaaYtEuk",
+      "title": "Israeli PM Gadi Eisenkot holds emergency security talks after violent Tel Aviv protests",
+      "channel": "CBC News",
+      "published": "2026-12-27T16:04:03+00:00"
+    },
+    {
+      "id": "9Fz6ie78cq8",
+      "title": "Cyberattack on Rogers may have accessed customer data",
+      "channel": "CBC News",
+      "published": "2026-12-26T19:10:08+00:00"
+    },
+    {
+      "id": "yLHCaWTqpwI",
+      "title": "How Robert Eggers Mixes Horror With History in ‘Werwulf’ | Anatomy of a Scene",
+      "channel": "The New York Times",
+      "published": "2026-12-26T17:00:19+00:00"
+    },
     {
       "id": "MiDK4Bap7KA",
       "title": "Finland reports suspected Russian airspace breach as Moscow strikes Kyiv",
@@ -108,18 +126,6 @@
       "title": "The SpaceX moonshot | FT Film",
       "channel": "Financial Times",
       "published": "2026-12-24T06:00:04+00:00"
-    },
-    {
-      "id": "uaO5IB2KSx4",
-      "title": "Canadian Blood Services hit by cyberattack | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-24T02:12:05+00:00"
-    },
-    {
-      "id": "mUSXH-88RFs",
-      "title": "'It's useless': Ukrainian journalist on Christmas ceasefire | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-24T02:02:14+00:00"
     },
     {
       "id": "0d55jnYxPho",
@@ -558,12 +564,6 @@
       "title": "How Peter Farrelly Captured a New Side of ‘Rocky’ | Anatomy of a Scene",
       "channel": "The New York Times",
       "published": "2026-11-13T16:00:02+00:00"
-    },
-    {
-      "id": "_GyVucbdf5w",
-      "title": "How Conservatives Feel About the Democrats’ Wins in Texas",
-      "channel": "The New York Times",
-      "published": "2026-11-13T15:00:39+00:00"
     },
     {
       "id": "gOccCAk2BN8",
