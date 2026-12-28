@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-27T17:22:32.111Z",
+  "updated": "2026-12-28T21:29:07.652Z",
   "videos": [
+    {
+      "id": "EqVk2SVUzNE",
+      "title": "'Cuba is not a threat to the United States,' says retired U.S. army major-general",
+      "channel": "CBC News",
+      "published": "2026-12-28T21:14:32+00:00"
+    },
+    {
+      "id": "wYk1A5l-J6o",
+      "title": "'Canada should be out front challenging U.S. aggression,' says former minister",
+      "channel": "CBC News",
+      "published": "2026-12-28T19:30:17+00:00"
+    },
+    {
+      "id": "rv9bc_yAIkw",
+      "title": "Canada, Latin America react to U.S. strike on Cuba",
+      "channel": "CBC News",
+      "published": "2026-12-28T17:30:07+00:00"
+    },
+    {
+      "id": "WilLUc47D-A",
+      "title": "Cuba severs diplomatic ties with U.S. after Trump's 'precision strike'",
+      "channel": "CBC News",
+      "published": "2026-12-28T16:58:24+00:00"
+    },
+    {
+      "id": "ObpyPvysex4",
+      "title": "We Found 232 Russian Military Sites Covered Up in Yandex Maps",
+      "channel": "The New York Times",
+      "published": "2026-12-28T16:00:21+00:00"
+    },
+    {
+      "id": "W435LouHHI8",
+      "title": "Is AI ruining online dating? | The Current",
+      "channel": "CBC News",
+      "published": "2026-12-28T15:00:24+00:00"
+    },
+    {
+      "id": "hQAPIVy0qZg",
+      "title": "The building where Canada began is now more accessible",
+      "channel": "CBC News",
+      "published": "2026-12-28T14:06:48+00:00"
+    },
+    {
+      "id": "sblIC5bFDQA",
+      "title": "The House's 2026 wrapped | The House",
+      "channel": "CBC News",
+      "published": "2026-12-28T14:00:36+00:00"
+    },
+    {
+      "id": "h_iU9K6xea4",
+      "title": "Can AI replace human touch in health care? A bioethicist weighs in",
+      "channel": "CBC News",
+      "published": "2026-12-27T18:03:28+00:00"
+    },
     {
       "id": "7j1UaaYtEuk",
       "title": "Israeli PM Gadi Eisenkot holds emergency security talks after violent Tel Aviv protests",
@@ -68,58 +122,10 @@
       "published": "2026-12-25T01:40:31+00:00"
     },
     {
-      "id": "Ou6UbuJX-j0",
-      "title": "Some AI chatbot medical advice inconsistent with safety standards: study | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-25T01:37:45+00:00"
-    },
-    {
-      "id": "JvtH7Ex_Of0",
-      "title": "Watch the Prime Minister’s 2026 Christmas message",
-      "channel": "CBC News",
-      "published": "2026-12-25T01:07:46+00:00"
-    },
-    {
-      "id": "nKxZv5BEVJg",
-      "title": "Political Pulse panel on stories to watch in 2027 | Power & Politics",
-      "channel": "CBC News",
-      "published": "2026-12-25T00:56:14+00:00"
-    },
-    {
-      "id": "bHwQnxZJp9Y",
-      "title": "Who was naughty and who was nice in Alberta politics | West of Centre",
-      "channel": "CBC News",
-      "published": "2026-12-24T15:00:37+00:00"
-    },
-    {
-      "id": "zrzS_6IOfQg",
-      "title": "This Regina wish-list program helps facilitate Christmas gift donations from strangers",
-      "channel": "CBC News",
-      "published": "2026-12-24T14:51:08+00:00"
-    },
-    {
-      "id": "hxjzDraPGak",
-      "title": "Some Canadian banks running low on cash amid cyberattack concerns",
-      "channel": "CBC News",
-      "published": "2026-12-24T14:44:12+00:00"
-    },
-    {
       "id": "Cv4TAnJEOos",
       "title": "I Put a 6-Color E-Ink Display in a Christmas Bauble",
       "channel": "Carl Bugeja",
       "published": "2026-12-24T14:39:49+00:00"
-    },
-    {
-      "id": "rIZxoh_jdOE",
-      "title": "Alberta politics in 2026: Who was naughty and who was nice? | West of Centre",
-      "channel": "CBC News",
-      "published": "2026-12-24T14:00:30+00:00"
-    },
-    {
-      "id": "tiXJFCT3cAM",
-      "title": "Why old tech is making a comeback | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-24T14:00:29+00:00"
     },
     {
       "id": "j7wnU8baEGE",
@@ -159,7 +165,7 @@
     },
     {
       "id": "mJ6DNy4V2wo",
-      "title": "Villeneuve on Robert Pattinson and Zendaya’s Desert Scene in ‘Dune: Part Three’ | Anatomy of a Scene",
+      "title": "How Denis Villeneuve Shot the Desert Meeting in ‘Dune: Part Three’ | Anatomy of a Scene",
       "channel": "The New York Times",
       "published": "2026-12-18T16:00:33+00:00"
     },
@@ -558,12 +564,6 @@
       "title": "Trump loses. European populism lives on | Martin Wolf on the US midterms | FT",
       "channel": "Financial Times",
       "published": "2026-11-14T05:00:33+00:00"
-    },
-    {
-      "id": "QcrceG0BGIk",
-      "title": "How Peter Farrelly Captured a New Side of ‘Rocky’ | Anatomy of a Scene",
-      "channel": "The New York Times",
-      "published": "2026-11-13T16:00:02+00:00"
     },
     {
       "id": "gOccCAk2BN8",
