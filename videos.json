@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-30T23:08:16.613Z",
+  "updated": "2026-12-31T18:42:13.306Z",
   "videos": [
+    {
+      "id": "12MxssFIbDc",
+      "title": "Governor General’s 2026 year-end message",
+      "channel": "CBC News",
+      "published": "2026-12-31T15:00:37+00:00"
+    },
+    {
+      "id": "rsfPEC8PuTM",
+      "title": "Why dairy farmers across North America are calling this Canadian farmer",
+      "channel": "CBC News",
+      "published": "2026-12-31T14:24:45+00:00"
+    },
+    {
+      "id": "1MAgX4T0zP8",
+      "title": "Massive winter storm slams California ahead of New Year's Eve",
+      "channel": "CBC News",
+      "published": "2026-12-31T14:22:46+00:00"
+    },
+    {
+      "id": "L6xqeVbEp0M",
+      "title": "Trump's looming Jan. 1 tariff threat on Canadian auto, steel",
+      "channel": "CBC News",
+      "published": "2026-12-31T14:19:39+00:00"
+    },
+    {
+      "id": "NbH4cc14Xe8",
+      "title": "The CD's of the future: 5 dimensional crystals",
+      "channel": "The Thought Emporium",
+      "published": "2026-12-31T12:24:55+00:00"
+    },
+    {
+      "id": "_lvztttSpS8",
+      "title": "Radon is a bigger problem than we thought",
+      "channel": "Veritasium",
+      "published": "2026-12-31T02:23:14+00:00"
+    },
+    {
+      "id": "EaqITGf7Sj8",
+      "title": "Deadly attack on Ottawa nurse: How can we protect health-care workers? | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-31T01:20:07+00:00"
+    },
+    {
+      "id": "ZZVNxU0ayW4",
+      "title": "'Enough is Enough': Ford repeats calls for tougher home invasion laws | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2026-12-31T01:07:10+00:00"
+    },
     {
       "id": "TS1uQ4M5OKM",
       "title": "What's next for Trump's Cuba strategy? | The Current",
@@ -54,42 +102,6 @@
       "title": "Quebec’s first big snowstorm of the season triggers power outages for thousands | Hanomansing Live",
       "channel": "CBC News",
       "published": "2026-12-30T02:19:18+00:00"
-    },
-    {
-      "id": "qpbXajM3g4s",
-      "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
-      "channel": "CBC News",
-      "published": "2026-12-30T02:08:02+00:00"
-    },
-    {
-      "id": "A46jLDJ4ov4",
-      "title": "UN Security Council holds emergency session on legality of U.S. strikes on Cuba",
-      "channel": "CBC News",
-      "published": "2026-12-29T19:43:02+00:00"
-    },
-    {
-      "id": "lNrRUNNR-ko",
-      "title": "The U.S. attacked Cuba. Now what? | The Current",
-      "channel": "CBC News",
-      "published": "2026-12-29T16:45:27+00:00"
-    },
-    {
-      "id": "0EAQ0h3D-Xg",
-      "title": "The U.S. strikes Cuba | Front Burner",
-      "channel": "CBC News",
-      "published": "2026-12-29T16:08:45+00:00"
-    },
-    {
-      "id": "0nxqHDYWdq8",
-      "title": "Should Canada be concerned about Trump's 'Donroe Doctrine'?",
-      "channel": "CBC News",
-      "published": "2026-12-29T14:46:15+00:00"
-    },
-    {
-      "id": "iTMDzr3DM7E",
-      "title": "The stories behind Ukraine's intricate embroidery and painted eggs",
-      "channel": "CBC News",
-      "published": "2026-12-29T13:08:02+00:00"
     },
     {
       "id": "ObpyPvysex4",
@@ -1490,12 +1502,6 @@
       "published": "2026-06-06T11:41:17+00:00"
     },
     {
-      "id": "tz23G_UXCGA",
-      "title": "Something is jamming GPS over Europe. Here's what we found",
-      "channel": "Veritasium",
-      "published": "2026-06-05T07:09:17+00:00"
-    },
-    {
       "id": "eq7fR9ISuCw",
       "title": "Electricity Does Not \"Split\" H₂O. And That's VERY Useful.",
       "channel": "NightHawkInLight",
@@ -2514,12 +2520,6 @@
       "title": "I made a GPU at home",
       "channel": "bitluni",
       "published": "2025-07-05T16:57:18+00:00"
-    },
-    {
-      "id": "IAuapNwJ2vQ",
-      "title": "I built a Talking, Levitating Servo Skull from Warhammer 40k",
-      "channel": "The Thought Emporium",
-      "published": "2025-06-26T13:05:09+00:00"
     },
     {
       "id": "2z7h5BOZ2Hk",
