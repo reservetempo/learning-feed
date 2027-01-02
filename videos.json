@@ -1,6 +1,30 @@
 {
-  "updated": "2027-01-01T18:50:47.571Z",
+  "updated": "2027-01-02T17:23:42.767Z",
   "videos": [
+    {
+      "id": "FkuNDP5LFag",
+      "title": "Inside the Lab Trying to Map a Whole Mouse Brain | E11 Bio",
+      "channel": "S3",
+      "published": "2027-01-02T17:00:20+00:00"
+    },
+    {
+      "id": "HtJC8Zs7OvY",
+      "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
+      "channel": "CBC News",
+      "published": "2027-01-02T14:44:23+00:00"
+    },
+    {
+      "id": "r1LJ_Sn9FWo",
+      "title": "After an election, what happens to unelected candidates? We found out",
+      "channel": "CBC News",
+      "published": "2027-01-02T14:13:20+00:00"
+    },
+    {
+      "id": "mSXCOWgKmFg",
+      "title": "U.S., Israel launch joint strikes against Iran after months-long lull in conflict | Hanomansing Live",
+      "channel": "CBC News",
+      "published": "2027-01-02T00:55:52+00:00"
+    },
     {
       "id": "LH_p_mzG5Fg",
       "title": "Trade Minister Dominic LeBlanc talks Trump raising Canadian auto tariffs | Power & Politics",
@@ -86,24 +110,6 @@
       "published": "2026-12-30T19:15:57+00:00"
     },
     {
-      "id": "ua-d6Swn9Xo",
-      "title": "Is the 'man flu' real? What new research really shows",
-      "channel": "CBC News",
-      "published": "2026-12-30T16:18:36+00:00"
-    },
-    {
-      "id": "fI6iZw7i6FI",
-      "title": "Cuba-tied Canadian mining company sees stock spike 90% after U.S. strike",
-      "channel": "CBC News",
-      "published": "2026-12-30T15:30:15+00:00"
-    },
-    {
-      "id": "fpvK_Qzn-Kg",
-      "title": "A fire, a fundraiser, and the long road to opening a business for newcomer couple | Creator Network",
-      "channel": "CBC News",
-      "published": "2026-12-30T15:09:02+00:00"
-    },
-    {
       "id": "ObpyPvysex4",
       "title": "We Found 232 Russian Military Sites Covered Up in Yandex Maps",
       "channel": "The New York Times",
@@ -117,7 +123,7 @@
     },
     {
       "id": "NJbIUpolbIE",
-      "title": "5 DIY Supermaterials, Made Better.",
+      "title": "I guess foam solves most of my science problems.",
       "channel": "NightHawkInLight",
       "published": "2026-12-26T15:55:34+00:00"
     },
@@ -1560,12 +1566,6 @@
       "title": "The Mammal Tier List",
       "channel": "TierZoo",
       "published": "2026-05-09T18:37:24+00:00"
-    },
-    {
-      "id": "08fWN8IktCc",
-      "title": "The Founder Challenging Modern Aviation | Astro Mechanica",
-      "channel": "S3",
-      "published": "2026-05-09T16:00:02+00:00"
     },
     {
       "id": "uxmJ5qT2Gaw",
